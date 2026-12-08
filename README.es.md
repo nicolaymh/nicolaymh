@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nicolay-moreno/"><img src="https://img.shields.io/badge/LinkedIn-nicolay--moreno-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
+  <a href="https://github.com/nicolaymh/nicolaymh/blob/main/CV-Nicolay-Moreno-Full-Stack-ES.pdf"><img src="https://img.shields.io/badge/Hoja_de_vida-PDF-1F6FEB?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Hoja de vida (PDF)" /></a>
   <img src="https://img.shields.io/badge/Bogot%C3%A1-Colombia-FCD116?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bogotá, Colombia" />
   <img src="https://komarev.com/ghpvc/?username=nicolaymh&label=Visitas%20al%20perfil&color=1F6FEB&style=for-the-badge" alt="Visitas al perfil" />
 </p>
@@ -35,6 +36,12 @@ const nicolay = {
 - 🌱 **Profundizando en:** C# y .NET, Python e inglés
 - 💬 **Pregúntame por:** agentes de voz con IA, integraciones con LLM con guardrails, e-commerce con Next.js
 - ⚡ **Dato curioso:** pasé de crear líneas telefónicas en una empresa de telecomunicaciones a orquestar agentes de voz con IA 📡 → 🤖
+
+## 🧭 Mi recorrido
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nicolaymh/nicolaymh/main/assets/terminal-es.svg" alt="Terminal: whoami y un git log de mi carrera" width="100%" />
+</p>
 
 ## 🚀 En qué trabajo
 
@@ -160,6 +167,10 @@ Tienda en línea y catálogo de productos para un cliente, con los productos ges
 </table>
 
 ## 📊 Actividad en GitHub
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nicolaymh/nicolaymh/output/profile-3d-contrib/profile-night-view.svg" alt="Calendario 3D de contribuciones" width="100%" />
+</p>
 
 <p align="center">
   <picture>
